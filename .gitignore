@@ -1,0 +1,14 @@
+.DS_Store
+backend/target/
+*.log
+*.tmp
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+*.local
+.idea/
+.vscode/
+*.iml
